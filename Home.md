@@ -1,1 +1,1 @@
-Please check out our detailed Wiki **[here](https://docs.180protocol.com/) **
+Please check out our detailed Wiki **[here](https://docs.180protocol.com/)**
